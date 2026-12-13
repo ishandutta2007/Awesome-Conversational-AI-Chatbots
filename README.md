@@ -22,20 +22,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Oracle Digital Assistant](https://www.oracle.com/chatbots/)**  
-  Enterprise conversational AI platform with prebuilt skills for Oracle applications and custom skill development. Positioned for organizations already invested in Oracle's cloud ecosystem.
-
-- **[Kore.ai](https://kore.ai/)**  
-  Enterprise conversational AI platform with **pay-as-you-go pricing from $100 reload** and **5,000 free sessions per account** (up to 5 bots) [citation: from prior research]. Positioned for businesses wanting multi-channel deployment without a large upfront commitment.
-
-- **[Google Dialogflow](https://cloud.google.com/dialogflow)**  
-  **Managed NLU service with easy onboarding and Google ecosystem integration.** Best for rapid prototyping or when you're comfortable with Google handling the model [citation:12]. **Trade-off**: less control over the model itself and costs scale with usage [citation:12]. Positioned for teams prioritizing speed of delivery over deep customization.
-
-- **[Ada](https://www.ada.cx/)**  
-  AI-powered customer service automation across chat, voice, and email. Positioned for support teams wanting no-code AI agent building with automated resolution workflows.
-
-- **[Cognigy](https://www.cognigy.com/)**  
-  Enterprise conversational AI platform focused on voice and chat automation. Positioned for large organizations needing robust telephony integration and enterprise governance.
+| Platform | Description | Pricing | Free Tier Limits |
+| --- | --- | --- | --- |
+| **[Oracle Digital Assistant](https://www.oracle.com/chatbots/)** | Enterprise conversational AI platform with prebuilt skills for Oracle applications and custom skill development. Positioned for organizations already invested in Oracle's cloud ecosystem. | Pay-as-you-go via OCI Universal Credits; metered per block of 250 requests/hour minimum per active instance | No Always Free tier; 30-day free trial with $300 OCI credit (usage actively metered at 250 req/hr minimum) |
+| **[Kore.ai](https://kore.ai/)** | Enterprise conversational AI platform positioned for businesses wanting multi-channel deployment without a large upfront commitment. | Essential tier starts at ~$50–$60/mo (billed annually); Pay-as-you-go at ~$0.20 per 15-min session | No permanent free plan; 90-day developer evaluation with $500 in free trial credits |
+| **[Google Dialogflow](https://cloud.google.com/dialogflow)** | Managed NLU service with easy onboarding and Google ecosystem integration. Best for rapid prototyping or teams prioritizing speed of delivery over deep customization. | Dialogflow ES: ~$0.002/text request; Dialogflow CX: $0.007/chat turn (Flows), $0.012/request (Playbooks) | ES: Free-forever Trial Edition (restricted quotas); CX: 12-month trial with $600 (Flows) / $1,000 (Playbooks) credits + 10 GiB/mo free data store |
+| **[Ada](https://www.ada.cx/)** | AI-powered customer service automation across chat, voice, and email. Positioned for support teams wanting no-code AI agent building with automated resolution workflows. | Starts at ~$30,000–$36,000/year (custom enterprise quote based on conversation volume) | No self-serve free tier or public free trial; custom demo/PoC available via sales |
+| **[Cognigy](https://www.cognigy.com/)** | Enterprise conversational AI platform focused on voice and chat automation. Positioned for large organizations needing robust telephony integration and enterprise governance. | Starts at ~$2,500/month (billed by billable conversations up to 50 inputs/24h + voice/add-ons) | No self-serve free tier or public free trial; custom PoC/trial environment available via sales |
 
 ## Open-Source GitHub Projects
 
