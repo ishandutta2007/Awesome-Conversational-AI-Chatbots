@@ -2,7 +2,7 @@
 
 <p align="left">
 <a href="https://github.com/ishandutta2007/Awesome-Awesom--Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-squrre&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Conversational-AI-Chatbots/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Conversational-AI-Chatbots?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Conversational-AI-Chatbots/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Conversational-AI-Chatbots?style=social" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Conversational-AI-Chatbots/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Conversational-AI-Chatbots?color=blue" alt="License" /></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -51,24 +51,24 @@ The sector exhibits a **hybrid market structure**: **concentrated** at the found
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Rasa](https://github.com/RasaHQ/rasa)** [![GitHub stars](https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white)](https://github.com/RasaHQ/rasa/stargazers)  
+- **[Rasa](https://github.com/RasaHQ/rasa)** [![GitHub_Stars](https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white)](https://github.com/RasaHQ/rasa/stargazers)  
   **The leading open-source framework for production conversational AI with full data control.** **Apache-2.0 licensed**, Python-based, runs fully on-premises, in private cloud, or hybrid architectures—critical for banking, government, and healthcare. **LLM-agnostic architecture** with NLU (intent classification, entity extraction), dialogue management for multi-step flows, custom actions, and enterprise auditability. *(Note: Rasa X community edition is discontinued.)*
 
-- **[Leon](https://github.com/leon-ai/leon)** [![GitHub stars](https://img.shields.io/github/stars/leon-ai/leon?style=social&color=white)](https://github.com/leon-ai/leon/stargazers)  
+- **[Leon](https://github.com/leon-ai/leon)** [![GitHub_Stars](https://img.shields.io/github/stars/leon-ai/leon?style=social&color=white)](https://github.com/leon-ai/leon/stargazers)  
   **Open-source personal assistant** that can live on your server. Built with Node.js and Python, Leon supports voice and text interactions, modular skills, and offline/privacy-preserving execution for developers building customizable personal AI assistants.
 
-- **[Botpress](https://github.com/botpress/botpress)** [![GitHub stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
+- **[Botpress](https://github.com/botpress/botpress)** [![GitHub_Stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
   **Developer-friendly open-source alternative with a visual flow editor.** **MIT licensed** for integrations, devtools, and SDKs. Combines a visual conversation builder with code escape hatches, a built-in CMS for rich content (cards, carousels, buttons), and an embeddable webchat frontend.
 
-- **[ChatterBot](https://github.com/gunthercox/ChatterBot)** [![GitHub stars](https://img.shields.io/github/stars/gunthercox/ChatterBot?style=social&color=white)](https://github.com/gunthercox/ChatterBot/stargazers)  
+- **[ChatterBot](https://github.com/gunthercox/ChatterBot)** [![GitHub_Stars](https://img.shields.io/github/stars/gunthercox/ChatterBot?style=social&color=white)](https://github.com/gunthercox/ChatterBot/stargazers)  
   **Python-based machine learning conversational dialog engine** that generates automated responses to user inputs using a selection of language-independent training corpora and pluggable storage/logic adapters.
 
-- **[Botkit](https://github.com/howdyai/botkit)** [![GitHub stars](https://img.shields.io/github/stars/howdyai/botkit?style=social&color=white)](https://github.com/howdyai/botkit/stargazers)  
+- **[Botkit](https://github.com/howdyai/botkit)** [![GitHub_Stars](https://img.shields.io/github/stars/howdyai/botkit?style=social&color=white)](https://github.com/howdyai/botkit/stargazers)  
   **Open-source developer tool** for building chat bots, apps, and custom integrations across major messaging platforms (Slack, Microsoft Teams, Webex, Facebook Messenger, and Twilio) with middleware and conversation state management.
 
-- **[Opsdroid](https://github.com/opsdroid/opsdroid)** [![GitHub stars](https://img.shields.io/github/stars/opsdroid/opsdroid?style=social&color=white)](https://github.com/opsdroid/opsdroid/stargazers)  
+- **[Opsdroid](https://github.com/opsdroid/opsdroid)** [![GitHub_Stars](https://img.shields.io/github/stars/opsdroid/opsdroid?style=social&color=white)](https://github.com/opsdroid/opsdroid/stargazers)  
   **Open-source ChatOps and bot framework** written in Python, designed to connect chat platforms (Slack, Matrix, Mattermost, Discord) with automation skills, NLU parsers (Rasa, Dialogflow, Recast), and event-driven workflows.
 
 ---
