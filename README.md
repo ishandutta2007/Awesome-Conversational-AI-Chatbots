@@ -1,67 +1,100 @@
-# Awesome-Conversational-AI-Chatbots
+![Awesome Conversational AI & Chatbots Banner](assets/banner.svg)
 
-## Top Conversational AI & Chatbots Ecosystem
+<p align="left">
+<a href="https://github.com/ishandutta2007/Awesome-Awesom--Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-squrre&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Conversational-AI-Chatbots/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Conversational-AI-Chatbots?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Conversational-AI-Chatbots/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Conversational-AI-Chatbots?color=blue" alt="License" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on NLU Frameworks, Dialogue Management & Self-Hosted Bot Platforms*  
-**Last updated: March 2026**
+# 🤖 Awesome Conversational AI & Chatbots
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Conversational AI & Chatbots**. These tools help teams build text- and voice-based assistants that understand intent, manage context, and connect to messaging channels—covering everything from managed NLU services with visual builders to self-hosted frameworks that give you full control over training data, dialogue logic, and deployment.
+**Curated Directory of Top Conversational AI Platforms, NLU Frameworks, Dialogue Management Engines & Open-Source Chatbot Builders**  
+*Last updated: March 2026*
 
-**Examples** include Rasa, Botpress, Oracle Digital Assistant, Kore.ai, Google Dialogflow, and OpenDialog (the category leaders).
+This repository tracks the best **SaaS conversational AI platforms** and **open-source chatbot frameworks** for building text- and voice-based AI assistants. Whether you are evaluating enterprise NLU services with visual flow builders or self-hosted, privacy-first dialogue management frameworks, this guide helps engineering and product teams compare pricing, free tier limits, company scale, and community adoption.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted conversational AI, open-source dialogue management, and community-driven bot frameworks—ideal for teams in regulated industries seeking data sovereignty, avoiding per-interaction SaaS fees, and maintaining full control over model behavior and conversation data. The open-source landscape is anchored by **Rasa** as the leading production framework with 21,400+ GitHub stars and full on-premises deployment , while **Botpress** offers a developer-friendly visual alternative and **OpenDialog** provides an open-source framework for complex multi-turn dialogue .
+> **Open-Source Emphasis:** Self-hosted conversational AI frameworks (anchored by **Rasa**, **Leon**, **Botpress**, **ChatterBot**, **Botkit**, and **Opsdroid**) are ideal for teams in regulated industries seeking data sovereignty, zero per-interaction SaaS fees, and full control over model behavior and conversation data.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+---
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## SaaS/Hosted Platforms
+---
 
-| Platform | Description | Pricing | Free Tier Limits |
-| --- | --- | --- | --- |
-| **[Oracle Digital Assistant](https://www.oracle.com/chatbots/)** | Enterprise conversational AI platform with prebuilt skills for Oracle applications and custom skill development. Positioned for organizations already invested in Oracle's cloud ecosystem. | Pay-as-you-go via OCI Universal Credits; metered per block of 250 requests/hour minimum per active instance | No Always Free tier; 30-day free trial with $300 OCI credit (usage actively metered at 250 req/hr minimum) |
-| **[Kore.ai](https://kore.ai/)** | Enterprise conversational AI platform positioned for businesses wanting multi-channel deployment without a large upfront commitment. | Essential tier starts at ~$50–$60/mo (billed annually); Pay-as-you-go at ~$0.20 per 15-min session | No permanent free plan; 90-day developer evaluation with $500 in free trial credits |
-| **[Google Dialogflow](https://cloud.google.com/dialogflow)** | Managed NLU service with easy onboarding and Google ecosystem integration. Best for rapid prototyping or teams prioritizing speed of delivery over deep customization. | Dialogflow ES: ~$0.002/text request; Dialogflow CX: $0.007/chat turn (Flows), $0.012/request (Playbooks) | ES: Free-forever Trial Edition (restricted quotas); CX: 12-month trial with $600 (Flows) / $1,000 (Playbooks) credits + 10 GiB/mo free data store |
-| **[Ada](https://www.ada.cx/)** | AI-powered customer service automation across chat, voice, and email. Positioned for support teams wanting no-code AI agent building with automated resolution workflows. | Starts at ~$30,000–$36,000/year (custom enterprise quote based on conversation volume) | No self-serve free tier or public free trial; custom demo/PoC available via sales |
-| **[Cognigy](https://www.cognigy.com/)** | Enterprise conversational AI platform focused on voice and chat automation. Positioned for large organizations needing robust telephony integration and enterprise governance. | Starts at ~$2,500/month (billed by billable conversations up to 50 inputs/24h + voice/add-ons) | No self-serve free tier or public free trial; custom PoC/trial environment available via sales |
+## 📊 Sector Overview & Market Dynamics
 
-## Open-Source GitHub Projects
+The global **Conversational AI & Chatbots** market is valued at approximately **$14.3B–$15.8B in 2025** and is projected to reach **$17.7B–$19.7B in 2026** (growing at ~22%–25% CAGR), fueled by enterprise adoption of LLM-powered agents, voice automation, and omnichannel customer support.  
+The sector exhibits a **hybrid market structure**: **concentrated** at the foundational infrastructure and hyperscaler layer (dominated by Google, Microsoft, Amazon, and Oracle), while **highly fragmented** at the application, vertical-specific, and open-source orchestration layers where specialized platforms and frameworks compete on customization, compliance, and developer experience.
 
-- **[Rasa](https://github.com/RasaHQ/rasa)**  
-  **The leading open-source framework for production conversational AI with full data control.** **Apache-2.0 licensed**, Python-based, **21,400 GitHub stars and 4,910 forks** [citation:1][citation:7]. **Runs fully on-premises, in private cloud, or hybrid architectures**—critical for banking, government, and healthcare where sensitive data must stay within approved systems [citation:6]. **LLM-agnostic architecture** lets you integrate multiple language models and switch providers without redesigning orchestration logic [citation:6]. **Key capabilities**: **NLU** for intent classification and entity extraction, **dialogue management** for multi-step flows with conversation repair patterns, **custom actions** for backend integration, and **auditability** for enterprise governance [citation:6]. **Trade-off**: steeper learning curve—you write training data, configure pipelines, and handle deployment yourself [citation:12]. **Rasa X is no longer maintained**—the community edition tool for conversation-driven development has been discontinued [citation:15]. **Best for teams in regulated industries** that need complete ownership over bot behavior and data, and are willing to invest engineering effort for precision and long-term scalability [citation:6][citation:12].
+---
 
-- **[Botpress](https://github.com/botpress/botpress)**  
-  **The most developer-friendly open-source alternative with a visual flow editor.** **MIT licensed** for the open-source repository (integrations, devtools, and SDKs) [citation:14]. **Visual flow editor** for mapping conversation paths while retaining the ability to drop into code for custom logic—handles both simple FAQ bots and complex multi-turn flows [citation:12]. **Built-in Content Management System** for managing bot responses, with support for rich content types (cards, carousels, action buttons, images, audio) and translation based on user language [citation:4]. **Webchat frontend** for embedding bots on websites, with React library and integrations for WordPress, Wix, and Webflow [citation:10]. **Botpress Cloud** handles hosting and deployment; the open-source repo provides integrations and devtools [citation:14]. **Trade-off**: the cloud platform is the primary product—self-hosting the full platform requires more effort than the cloud experience [citation:8]. **Best for developers wanting a quick-start framework** with visual tooling and flexibility, though with fewer enterprise integrations than Rasa [citation:6][citation:12].
+## ☁️ SaaS / Hosted Platforms
 
-- **[OpenDialog](https://github.com/opendialog-ai/opendialog)**  
-  **Open-source framework for complex multi-turn, contextual conversations.** Designed for teams that need **visibility into how conversations are handled** and want tight control over dialogue logic [citation:6]. **Developer-friendly tools** for testing, debugging, and fine-tuning complex dialogues [citation:6]. **Customizable workflows**—extend or adjust conversation logic without being locked into rigid patterns [citation:6]. **Precision in conversation design** with nuanced rules and context handling for enterprise use cases [citation:6]. **Trade-off**: smaller ecosystem and lower commercial adoption—may require extra effort to integrate additional tools [citation:6]. **Best for teams that need deep control over dialogue flow** and are comfortable building supporting features themselves.
+*Sorted by Company Size (Revenue / Valuation, descending).*
 
-### Additional Strong Open-Source Options
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limits |
+| --- | --- | --- | --- | --- |
+| **[Google Dialogflow](https://cloud.google.com/dialogflow)** | Managed NLU service with easy onboarding and Google ecosystem integration. Best for rapid prototyping or teams prioritizing speed of delivery over deep customization. | ~$350B+ annual revenue (Alphabet / Google, ~$2T+ market cap) | Dialogflow ES: ~$0.002/text request; Dialogflow CX: $0.007/chat turn (Flows), $0.012/request (Playbooks) | ES: Free-forever Trial Edition (restricted quotas); CX: 12-month trial with $600 (Flows) / $1,000 (Playbooks) credits + 10 GiB/mo free data store |
+| **[Oracle Digital Assistant](https://www.oracle.com/chatbots/)** | Enterprise conversational AI platform with prebuilt skills for Oracle applications and custom skill development. Positioned for organizations invested in Oracle's cloud ecosystem. | ~$53B+ annual revenue (Oracle, ~$400B+ market cap) | Pay-as-you-go via OCI Universal Credits; metered per block of 250 requests/hour minimum per active instance | No Always Free tier; 30-day free trial with $300 OCI credit (usage actively metered at 250 req/hr minimum) |
+| **[Kore.ai](https://kore.ai/)** | Enterprise conversational AI platform positioned for businesses wanting multi-channel deployment without a large upfront commitment. | $500M–$1.2B valuation (~$100M–$500M est. revenue) | Essential tier starts at ~$50–$60/mo (billed annually); Pay-as-you-go at ~$0.20 per 15-min session | No permanent free plan; 90-day developer evaluation with $500 in free trial credits |
+| **[Cognigy](https://www.cognigy.com/)** | Enterprise conversational AI platform focused on voice and chat automation. Positioned for large organizations needing robust telephony integration and enterprise governance. | Acquired by NICE for $955M (~$37M+ ARR) | Starts at ~$2,500/month (billed by billable conversations up to 50 inputs/24h + voice/add-ons) | No self-serve free tier or public free trial; custom PoC/trial environment available via sales |
+| **[Ada](https://www.ada.cx/)** | AI-powered customer service automation across chat, voice, and email. Positioned for support teams wanting no-code AI agent building with automated resolution workflows. | Acquired by Dialpad for ~$430M (prev. $1.2B Series C valuation; ~$50M ARR) | Starts at ~$30,000–$36,000/year (custom enterprise quote based on conversation volume) | No self-serve free tier or public free trial; custom demo/PoC available via sales |
 
-- **Hermes Agent** — **MIT-licensed personal AI agent with learning memory and multiple execution backends** (262.8k GitHub stars) [citation:11]. **Defaults to smart command approval** and can create skills from experience [citation:11]. **Not a traditional chatbot framework**—focused on personal agent workflows rather than customer-facing conversational AI. Best as a reference for agent architectures with cautious approval defaults.
-- **OpenClaw** — **MIT-licensed shared Gateway for multi-channel agent deployment** (394.4k GitHub stars) [citation:11]. Answers in 20+ channels including Discord, Slack, Teams, and WhatsApp, with native apps for macOS, iOS, Android, Windows, and Linux [citation:11]. **Not a NLU/dialogue framework**—it provides the channel and session layer for agents. Best as a reference for multi-channel agent gateways.
+---
 
-**Frameworks for building custom systems**: Choose **Rasa** for regulated industries needing full data control and production-grade NLU/dialogue management , **Botpress** for visual flow building with developer escape hatches , or **OpenDialog** for complex contextual dialogue with tight control . For multi-channel agent deployment, **OpenClaw** provides the gateway layer [citation:11].
+## 🛠️ Open-Source GitHub Projects
 
-## How to Contribute
+*Sorted by GitHub Stars (descending).*
+
+- **[Rasa](https://github.com/RasaHQ/rasa)** [![GitHub stars](https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white)](https://github.com/RasaHQ/rasa/stargazers)  
+  **The leading open-source framework for production conversational AI with full data control.** **Apache-2.0 licensed**, Python-based, runs fully on-premises, in private cloud, or hybrid architectures—critical for banking, government, and healthcare. **LLM-agnostic architecture** with NLU (intent classification, entity extraction), dialogue management for multi-step flows, custom actions, and enterprise auditability. *(Note: Rasa X community edition is discontinued.)*
+
+- **[Leon](https://github.com/leon-ai/leon)** [![GitHub stars](https://img.shields.io/github/stars/leon-ai/leon?style=social&color=white)](https://github.com/leon-ai/leon/stargazers)  
+  **Open-source personal assistant** that can live on your server. Built with Node.js and Python, Leon supports voice and text interactions, modular skills, and offline/privacy-preserving execution for developers building customizable personal AI assistants.
+
+- **[Botpress](https://github.com/botpress/botpress)** [![GitHub stars](https://img.shields.io/github/stars/botpress/botpress?style=social&color=white)](https://github.com/botpress/botpress/stargazers)  
+  **Developer-friendly open-source alternative with a visual flow editor.** **MIT licensed** for integrations, devtools, and SDKs. Combines a visual conversation builder with code escape hatches, a built-in CMS for rich content (cards, carousels, buttons), and an embeddable webchat frontend.
+
+- **[ChatterBot](https://github.com/gunthercox/ChatterBot)** [![GitHub stars](https://img.shields.io/github/stars/gunthercox/ChatterBot?style=social&color=white)](https://github.com/gunthercox/ChatterBot/stargazers)  
+  **Python-based machine learning conversational dialog engine** that generates automated responses to user inputs using a selection of language-independent training corpora and pluggable storage/logic adapters.
+
+- **[Botkit](https://github.com/howdyai/botkit)** [![GitHub stars](https://img.shields.io/github/stars/howdyai/botkit?style=social&color=white)](https://github.com/howdyai/botkit/stargazers)  
+  **Open-source developer tool** for building chat bots, apps, and custom integrations across major messaging platforms (Slack, Microsoft Teams, Webex, Facebook Messenger, and Twilio) with middleware and conversation state management.
+
+- **[Opsdroid](https://github.com/opsdroid/opsdroid)** [![GitHub stars](https://img.shields.io/github/stars/opsdroid/opsdroid?style=social&color=white)](https://github.com/opsdroid/opsdroid/stargazers)  
+  **Open-source ChatOps and bot framework** written in Python, designed to connect chat platforms (Slack, Matrix, Mattermost, Discord) with automation skills, NLU parsers (Rasa, Dialogflow, Recast), and event-driven workflows.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
+2. Add/edit entries in `README.md` (follow existing table/list format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Conversational-AI-Chatbots&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Conversational-AI-Chatbots&type=date&legend=top-left)
+
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Conversational AI platforms process user conversations and potentially sensitive PII; enforce data retention policies, PII redaction, and compliance with applicable privacy regulations. **Self-hosted frameworks keep conversation data on your infrastructure**, while SaaS platforms transmit data to third parties.
-- **Tool choice depends on whether you need data sovereignty, visual development, or dialogue precision.** **Rasa is the only open-source option designed for regulated industries**—it runs fully on-premises, is LLM-agnostic, and provides auditability for enterprise governance [citation:6]. **Botpress offers a visual flow editor** that sits between full-code and no-code, making it accessible to non-developers while retaining developer escape hatches [citation:12]. **OpenDialog is for teams needing complex multi-turn dialogue control**, though its smaller ecosystem means more integration work [citation:6]. **Rasa X is discontinued**—do not plan new deployments around it [citation:15]. **Dialogflow is managed and fast to start** but offers less control over the model itself [citation:12]. Validate whether you need on-premises deployment (Rasa), visual development (Botpress), or complex dialogue precision (OpenDialog) before committing.
+- Validate pricing, quotas, and licensing directly with each vendor or repository before production deployment.
 
 ---
 
