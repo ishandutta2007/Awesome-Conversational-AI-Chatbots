@@ -84,6 +84,17 @@ The sector exhibits a **hybrid market structure**: **concentrated** at the found
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Conversational AI & Chatbots**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Conversational-AI-Chatbots&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Conversational-AI-Chatbots&type=date&legend=top-left)
