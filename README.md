@@ -71,6 +71,9 @@ The sector exhibits a **hybrid market structure**: **concentrated** at the found
 - **[Opsdroid](https://github.com/opsdroid/opsdroid)** [![GitHub_Stars](https://img.shields.io/github/stars/opsdroid/opsdroid?style=social&color=white)](https://github.com/opsdroid/opsdroid/stargazers)  
   **Open-source ChatOps and bot framework** written in Python, designed to connect chat platforms (Slack, Matrix, Mattermost, Discord) with automation skills, NLU parsers (Rasa, Dialogflow, Recast), and event-driven workflows.
 
+- **[yoio](https://github.com/bitchballout/yoio-bot)**  
+  **Open-source Brazilian chatbot with no AI and no language model.** **MIT licensed**, rule-based Android app that learns from conversation and builds its own replies with bidirectional Markov chains, PCFG, POS tagging, BM25 and reranking.
+
 ---
 
 ## 🤝 How to Contribute
